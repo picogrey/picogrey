@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Grey Dillman. Personal website coming soon.">
+  <meta name="theme-color" content="#090c0e">
+  <title>Grey Dillman — Coming soon</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23090c0e' d='M0 0h40v40H0z'/%3E%3Cpath stroke='%23e9edee' stroke-width='5' d='m17 9-8 22m22-22-8 22'/%3E%3C/svg%3E">
+  <style>
+    :root { color-scheme: dark; background: #090c0e; color: #e9edee; font-family: Arial, Helvetica, sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: flex; flex-direction: column; padding: 0 clamp(24px, 5vw, 80px); }
+    ::selection { background: #c1d5df; color: #090c0e; }
+    header, footer { display: flex; justify-content: space-between; align-items: center; gap: 20px; font: 10px 'Courier New', monospace; letter-spacing: 1.5px; text-transform: uppercase; color: #9ba5aa; }
+    header { min-height: 90px; border-bottom: 1px solid #2c3439; }
+    .mark { display: inline-block; width: 15px; height: 20px; border-left: 3px solid #e9edee; border-right: 3px solid #e9edee; transform: skew(-20deg); }
+    main { flex: 1; display: flex; align-items: center; position: relative; padding: 90px 0; isolation: isolate; }
+    .grid { position: absolute; z-index: -1; width: min(48vw, 660px); height: 100%; right: 0; opacity: .55; background-image: linear-gradient(#24313b 1px, transparent 1px), linear-gradient(90deg, #24313b 1px, transparent 1px); background-size: 64px 64px; mask-image: radial-gradient(ellipse, black, transparent 70%); }
+    .grid:after { content: ''; position: absolute; width: 40%; aspect-ratio: 1; top: 50%; left: 50%; border: 1px solid #68808e; transform: translate(-50%, -50%) rotate(45deg); }
+    .intro { animation: arrive .8s ease-out both; }
+    .label { font: 11px 'Courier New', monospace; text-transform: uppercase; color: #9ba5aa; letter-spacing: 2px; margin: 0 0 30px; }
+    .label:before { content: '+'; margin-right: 12px; color: #e9edee; }
+    h1 { font-size: clamp(60px, 12vw, 180px); font-weight: 500; text-transform: uppercase; line-height: .91; letter-spacing: -.065em; margin: 0 0 38px; }
+    .status { display: flex; align-items: center; gap: 13px; color: #b5c0c6; font: 12px 'Courier New', monospace; text-transform: uppercase; letter-spacing: 2px; }
+    .status:before { content: ''; width: 6px; height: 6px; background: #b5c0c6; }
+    footer { border-top: 1px solid #2c3439; min-height: 75px; }
+    @keyframes arrive { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 600px) { header { min-height: 72px; } main { padding: 85px 0; } .grid { width: 100%; opacity: .3; } footer { font-size: 9px; letter-spacing: 1px; } }
+    @media (prefers-reduced-motion: reduce) { .intro { animation: none; } }
+  </style>
+</head>
+<body>
+  <header><span class="mark" aria-hidden="true"></span><span>Personal website</span></header>
+  <main>
+    <div class="grid" aria-hidden="true"></div>
+    <div class="intro">
+      <p class="label">Site in development</p>
+      <h1>Grey<br>Dillman.</h1>
+      <p class="status">Coming soon</p>
+    </div>
+  </main>
+  <footer><span>© Grey Dillman</span><span>More to follow.</span></footer>
+</body>
+</html>
